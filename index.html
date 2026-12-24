@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="div-container" onkeydown="if (event.key === 'Enter') calculate()">
+        <input type="text" class="input" placeholder="Enter">
+        <div class="row">
+            <div class="digit" onclick="addValue('1')">1</div>
+            <div class="digit" onclick="addValue('2')">2</div>
+            <div class="digit" onclick="addValue('3')">3</div>
+            <div class="operation" onclick="addValue('+')">+</div>
+        </div>
+
+        <div class="row">
+            <div class="digit" onclick="addValue('4')">4</div>
+            <div class="digit" onclick="addValue('5')">5</div>
+            <div class="digit" onclick="addValue('6')">6</div>
+            <div class="operation" onclick="addValue('-')">-</div>
+        </div>
+
+        <div class="row">
+            <div class="digit" onclick="addValue('7')">7</div>
+            <div class="digit" onclick="addValue('8')">8</div>
+            <div class="digit" onclick="addValue('9')">9</div>
+            <div class="operation" onclick="addValue('*')">*</div>
+        </div>
+
+        <div class="row">
+            <div class="digit" onclick="addValue('0')">0</div>
+            <div class="digit" onclick="addValue('.')">.</div>
+            <div class="digit" onclick="calculate()">=</div>
+            <div class="operation" onclick="addValue('/')">/</div>
+        </div>
+
+        <div class="row">
+            <div class="clear-button" onclick="clearInput()">Clear</div>
+            <div class="Text" onclick="calculate()">Calculate</div>
+        </div>
+
+        <div class="solution"></div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
